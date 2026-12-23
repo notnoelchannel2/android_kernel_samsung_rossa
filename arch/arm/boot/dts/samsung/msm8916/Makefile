@@ -370,7 +370,10 @@ ifeq ($(CONFIG_SEC_FORTUNA_PROJECT),y)
 endif
 
 ifeq ($(CONFIG_SEC_ROSSA_PROJECT),y)
-	ifeq ($(CONFIG_MACH_ROSSA_TMO),y)
+	ifeq ($(CONFIG_MACH_ROSSA_EUR_OPEN),y)
+		dtb-y += msm8916-sec-rossa-eur-r00.dtb
+		dtb-y += msm8916-sec-rossa-eur-r01.dtb
+	else ifeq ($(CONFIG_MACH_ROSSA_TMO),y)
 		dtb-y += msm8916-sec-rossatmo-r00.dtb
 	else ifeq ($(CONFIG_MACH_ROSSA_SPR),y)
 		dtb-y += msm8916-sec-rossaspr-r00.dtb

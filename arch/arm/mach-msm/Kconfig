@@ -1185,6 +1185,10 @@ config SEC_ROSSA_PROJECT
 	help
 	  Support for Samsung Rossa Project
 
+config MACH_ROSSA_EUR_OPEN
+	bool "Samsung ROSSA Europe (SM-G360F)"
+	depends on SEC_ROSSA_PROJECT
+
 config MACH_ROSSA_SPR
     depends on SEC_ROSSA_PROJECT
 	default n
